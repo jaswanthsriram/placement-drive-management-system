@@ -6,6 +6,4 @@
 
 **Register Number:** 24BDS0259
 
-## Experiment Details
-
-This folder contains the WBS diagrams, estimation sheet, project schedule and Gantt chart for Experiment 2.
+# EXPERIMENT PDF IS MENTIONED BELOW CLICK ON TO OPEN THE PDF
