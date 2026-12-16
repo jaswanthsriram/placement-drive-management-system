@@ -1,2 +1,1 @@
-# placement-drive-management-system
-software engineering lab project
+PROJECTS ARE ABOVE IN THE SPECIFIED EXPERIMENTS CLICK ON THE NEEDED EXPERIMENT
